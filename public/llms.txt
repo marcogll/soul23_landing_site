@@ -1,0 +1,48 @@
+# soul:23
+
+> Agencia digital mexicana que diseña sitios web, contenido audiovisual, automatizaciones, dashboards, bots e integraciones para negocios que quieren vender, medir y operar con menos carga manual.
+
+Sitio principal: https://soul23.mx/
+
+Contacto:
+- Email: hi@soul23.mx
+- Privacidad: privacy@soul23.mx
+- Teléfono/WhatsApp: +52 844 227 8408
+- Instagram: https://www.instagram.com/soul23.mx
+
+## Servicios principales
+
+- Sitios web y landing pages para captación, presencia, formularios y conexión a WhatsApp.
+- Diseño, marketing digital, campañas y publicidad.
+- Contenido audiovisual para marca, redes, campañas, reclutamiento, cursos y conversión.
+- Automatización de procesos administrativos con formularios, email, WhatsApp, CRM, hojas de cálculo, webhooks y n8n.
+- Dashboards de operación, ventas, asistencia, producción, satisfacción y métricas de negocio.
+- Web apps a la medida, bots de WhatsApp, encuestas automáticas, clasificación con IA y reportes.
+
+## Rutas importantes
+
+- / — Homepage con servicios, proceso, portafolio, industrias y contacto.
+- /contenido — Muestras de contenido audiovisual.
+- /automatizaciones — Explicación de automatizaciones, ejemplos, flujos y encuesta interactiva.
+- /privacidad — Política de privacidad.
+- /terminos — Términos y condiciones.
+
+## Industrias atendidas
+
+Belleza, spa, salud, clínicas, contabilidad, servicios profesionales, manufactura, recursos humanos, educación, cursos, restaurantes y negocios B2B.
+
+## Proyectos destacados
+
+- Vanity Experience: sitio principal para salón, spa y academy.
+- Cursos Vanity: ecommerce y checkout para venta de cursos.
+- Soy tu Conta: landing profesional para servicios contables.
+- Dra. Daniela Flores: landing médica con WhatsApp, ubicación, pagos y servicios.
+- Notaría Pública 39: sitio institucional para servicios notariales.
+- CAROL Assessment: evaluación técnica para manufactura y moldeo por inyección con reporte PDF.
+- Massive Dynamic: dashboard de asistencia, horarios, retardos, horas extra y cumplimiento.
+- Dashboard Beauty: panel para citas, clientes, staff, ventas, comisiones y rentabilidad.
+
+## Palabras clave descriptivas
+
+agencia digital México, diseño web Saltillo, landing pages, automatización de procesos, automatización WhatsApp, dashboards empresariales, web apps a la medida, n8n, bots de WhatsApp, contenido audiovisual, marketing digital, formularios inteligentes, CRM, reportes automáticos, sitios web para negocios.
+

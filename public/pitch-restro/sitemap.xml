@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://restro.soul23.cloud/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://restro.soul23.cloud/producto.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://restro.soul23.cloud/planes.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://restro.soul23.cloud/addons.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://restro.soul23.cloud/operacion.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://restro.soul23.cloud/reservas.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://restro.soul23.cloud/cocina.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://restro.soul23.cloud/inventario.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://restro.soul23.cloud/staff.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://restro.soul23.cloud/clientes.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://restro.soul23.cloud/delivery.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://restro.soul23.cloud/reportes.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://restro.soul23.cloud/preventa.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://restro.soul23.cloud/faq.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://restro.soul23.cloud/objeciones.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://restro.soul23.cloud/enterprise.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://restro.soul23.cloud/contacto.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://restro.soul23.cloud/inversores.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+</urlset>

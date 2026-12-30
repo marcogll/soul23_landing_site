@@ -1,0 +1,73 @@
+<p align="center">
+  <a href="https://soul23.mx">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_wh.png">
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png">
+      <img
+        src="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png"
+        width="110"
+        alt="Soul:23">
+    </picture>
+  </a>
+</p>
+
+<h1 align="center">Soul:23 Landing Site</h1>
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+<p align="center">
+  Sitio web de Soul:23 — React, TypeScript y Vite.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-3a3a3a?style=flat-square&logo=react&logoColor=white">
+  <img src="https://img.shields.io/badge/TypeScript-3a3a3a?style=flat-square&logo=typescript&logoColor=white">
+  <img src="https://img.shields.io/badge/Vite-3a3a3a?style=flat-square&logo=vite&logoColor=white">
+</p>
+
+---
+
+## Descripción
+
+Proyecto Vite + React + TypeScript reconstruido a partir del sitio estático publicado (`public_html.zip`), para poder editar el código fuente y recompilar el sitio sin depender del bundle minificado.
+
+El renderizado del proyecto coincide con el del build original.
+
+## Estructura
+
+| Ruta | Contenido |
+| --- | --- |
+| `index.html` | Entrada HTML con meta tags, Open Graph, JSON-LD y fuentes |
+| `src/` | Código fuente de páginas, secciones, componentes, estilos y utilidades |
+| `src/components/`, `src/sections/`, `src/pages/` | UI de la landing y rutas (`/`, `/contenido`, `/automatizaciones`, `/privacidad`, `/terminos`) |
+| `src/index.css` | Estilos compilados y personalizados del sitio |
+| `src/vendor/` | Implementaciones empaquetadas de librerías de terceros y aliases (`react`, `gsap`, `lenis`, `react-router-dom`) |
+| `public/` | Imágenes, videos, fuentes, `.htaccess`, `_redirects`, SEO y micrositios (`dradfg`, `pinturas_mg`, `pitch-restro`, `soytuconta`) |
+| `public_html.zip` | Respaldo del sitio estático original |
+
+## Desarrollo
+
+```bash
+npm ci
+npm run dev       # http://localhost:1111
+```
+
+## Compilar para publicar
+
+```bash
+npm run build
+```
+
+El resultado queda en `dist/` listo para copiarse a `public_html/` del hosting (incluye `.htaccess` y `_redirects` tomados de `public/`).
+
+```bash
+npm run preview   # vista previa local del build
+```
+
+## Licencia
+
+MITNC-1.0. Consulta los términos en [la licencia](https://github.com/the-shop/mitnc/blob/main/LICENSE).

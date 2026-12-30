@@ -1,0 +1,6 @@
+node_modules
+dist
+hostinger
+.DS_Store
+*.local
+public_html.zip
