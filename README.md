@@ -68,6 +68,15 @@ El resultado queda en `dist/` listo para copiarse a `public_html/` del hosting (
 npm run preview   # vista previa local del build
 ```
 
+## Verificación de propiedad en Google Search Console
+
+Se pueden usar los dos métodos HTML sin conflictos:
+
+- **Etiqueta HTML:** pegar `<meta name="google-site-verification" content="TU_TOKEN" />` dentro de `<head>` en `index.html` (hay un marcador preparado).
+- **Archivo HTML:** colocar el archivo `googleXXXXXXXXXX.html` que entrega Search Console en la raíz de `public/`, para que se publique en `https://soul23.mx/googleXXXXXXXXXX.html` (sin redirecciones).
+
+Los tokens son personales de cada cuenta de Google y no se incluyen en el repositorio.
+
 ## Licencia
 
 MITNC-1.0. Consulta los términos en [la licencia](https://github.com/the-shop/mitnc/blob/main/LICENSE).
