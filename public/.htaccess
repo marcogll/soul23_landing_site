@@ -2,6 +2,9 @@
   RewriteEngine On
   RewriteBase /
 
+  # Serve the static English privacy policy directly (no redirect)
+  RewriteRule ^privacy$ privacy/index.html [L]
+
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]

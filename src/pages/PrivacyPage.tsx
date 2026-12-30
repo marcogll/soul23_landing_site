@@ -54,7 +54,13 @@ function w4() {
                   g.jsx("p", {
                     "code-path": "src/pages/PrivacyPage.tsx:76:15",
                     className: "mt-6 text-sm text-ash font-sans",
-                    children: "Última actualización: 30 de mayo de 2026",
+                    children: "Última actualización: 29 de diciembre de 2026",
+                  }),
+                  g.jsx("a", {
+                    href: "/privacy",
+                    className:
+                      "mt-3 inline-block text-sm text-amber hover:underline font-sans",
+                    children: "Read this policy in English →",
                   }),
                 ],
               }),
@@ -197,7 +203,7 @@ function w4() {
                         "border-t border-sand pt-8 text-charcoal font-sans font-light",
                       children: g.jsx("p", {
                         "code-path": "src/pages/PrivacyPage.tsx:124:17",
-                        children: "Última actualización: 30 de mayo de 2026.",
+                        children: "Última actualización: 29 de diciembre de 2026.",
                       }),
                     }),
                   ],

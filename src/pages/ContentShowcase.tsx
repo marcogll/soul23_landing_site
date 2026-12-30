@@ -417,6 +417,14 @@ const S4 = [
     body: "No vendemos ni alquilamos tus datos personales. Solo compartimos información con proveedores de servicios esenciales, como hosting, analytics y comunicación, bajo acuerdos de confidencialidad y cuando es necesario para prestar el servicio. No compartimos datos con terceros salvo cuando la ley lo ordene expresamente mediante mandamiento judicial o requerimiento de autoridad competente.",
   },
   {
+    title: "Datos de cuentas de Google e integraciones",
+    items: [
+      "Cuando autorizas una integración con servicios de Google (como Google Calendar, Gmail, Drive, Sheets, Analytics o Search Console), accedemos únicamente a los permisos (scopes) que apruebas explícitamente en la pantalla de consentimiento.",
+      "Usamos estos datos exclusivamente para operar y mantener la función autorizada; no los vendemos, no los usamos para publicidad ni los compartimos con terceros ajenos a la prestación del servicio.",
+      "Puedes revocar el acceso en cualquier momento desde la página de permisos de tu cuenta de Google (myaccount.google.com/permissions) o escribiendo a privacy@soul23.mx; al revocarlo eliminamos o desactivamos los tokens y datos asociados.",
+    ],
+  },
+  {
     title: "Datos sintéticos en demos y materiales públicos",
     body: "La información que mostramos en demos, dashboards y casos de uso de nuestro sitio web ha sido alterada sintéticamente. No corresponde a datos reales de clientes ni de sus operaciones. Toda la data utilizada en materiales promocionales es generada con fines ilustrativos y de protección a la privacidad.",
   },
