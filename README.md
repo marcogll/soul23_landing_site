@@ -43,7 +43,8 @@ El renderizado del proyecto coincide con el del build original.
 | --- | --- |
 | `index.html` | Entrada HTML con meta tags, Open Graph, JSON-LD y fuentes |
 | `src/` | Código fuente de páginas, secciones, componentes, estilos y utilidades |
-| `src/components/`, `src/sections/`, `src/pages/` | UI de la landing y rutas (`/`, `/contenido`, `/automatizaciones`, `/privacidad`, `/terminos`) |
+| `src/components/`, `src/sections/`, `src/pages/` | UI de la landing y rutas (`/`, `/contenido`, `/automatizaciones`, `/privacidad`, `/privacy`, `/terminos`) |
+| `public/privacy/index.html` | Política de privacidad en inglés en HTML estático (servida en `/privacy` sin JS, para verificación de Google) |
 | `src/index.css` | Estilos compilados y personalizados del sitio |
 | `src/vendor/` | Implementaciones empaquetadas de librerías de terceros y aliases (`react`, `gsap`, `lenis`, `react-router-dom`) |
 | `public/` | Imágenes, videos, fuentes, `.htaccess`, `_redirects`, SEO y micrositios (`dradfg`, `pinturas_mg`, `pitch-restro`, `soytuconta`) |

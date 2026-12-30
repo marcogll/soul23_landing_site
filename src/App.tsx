@@ -3,6 +3,7 @@ import { PT as Home } from "./pages/Home";
 import { _4 as ContentShowcase } from "./pages/ContentShowcase";
 import { JR as AutomationsPage } from "./pages/AutomationsPage";
 import { w4 as PrivacyPage } from "./pages/PrivacyPage";
+import { PrivacyEnPage } from "./pages/PrivacyEnPage";
 import { E4 as TermsPage } from "./pages/TermsPage";
 
 export default function App() {
@@ -12,6 +13,7 @@ export default function App() {
       <Route path="/contenido" element={<ContentShowcase />} />
       <Route path="/automatizaciones" element={<AutomationsPage />} />
       <Route path="/privacidad" element={<PrivacyPage />} />
+      <Route path="/privacy" element={<PrivacyEnPage />} />
       <Route path="/terminos" element={<TermsPage />} />
     </Routes>
   );
