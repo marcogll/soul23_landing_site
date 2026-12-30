@@ -1,31 +1,39 @@
 # soul:23
 
-> Agencia digital mexicana que diseña sitios web, contenido audiovisual, automatizaciones, dashboards, bots e integraciones para negocios que quieren vender, medir y operar con menos carga manual.
+> Agencia digital mexicana en Saltillo, Coahuila, especializada en servicios de IA, marketing digital, diseño de sitios web, contenido audiovisual, automatización de procesos con n8n, dashboards y web apps a la medida para negocios que quieren vender, medir y operar mejor.
 
 Sitio principal: https://soul23.mx/
+Versión Markdown: https://soul23.mx/index.md
+MCP Server Card: https://soul23.mx/.well-known/mcp/server-card.json
 
-Contacto:
-- Email: hi@soul23.mx
-- Privacidad: privacy@soul23.mx
-- Teléfono/WhatsApp: +52 844 227 8408
+## Páginas clave
+
+- [Inicio — servicios de IA, marketing y automatización](https://soul23.mx/)
+- [Nosotros / About](https://soul23.mx/about)
+- [Contacto / Contact](https://soul23.mx/contact)
+- [Contenido audiovisual](https://soul23.mx/contenido)
+- [Automatizaciones](https://soul23.mx/automatizaciones)
+- [Política de privacidad (español)](https://soul23.mx/privacidad)
+- [Privacy Policy (English)](https://soul23.mx/privacy)
+- [Términos y condiciones](https://soul23.mx/terminos)
+
+## Servicios de IA y marketing
+
+- [Servicios de IA: clasificación con IA, bots, asistentes y encuestas automáticas](https://soul23.mx/automatizaciones)
+- [Marketing digital, publicidad y contenido para marca y conversión](https://soul23.mx/contenido)
+- [Diseño de sitios web y landing pages](https://soul23.mx/#servicios)
+- [Automatización de procesos con n8n, WhatsApp, CRM y webhooks](https://soul23.mx/automatizaciones)
+- [Dashboards y web apps a la medida](https://soul23.mx/#portafolio)
+
+## Contacto y datos de la organización
+
+- Nombre: soul:23 (Noiré Collective SLW)
+- Ubicación: Saltillo, Coahuila, México
+- Email general: hi@soul23.mx
+- Email de privacidad: privacy@soul23.mx
+- Teléfono / WhatsApp: +52 844 227 8408
 - Instagram: https://www.instagram.com/soul23.mx
-
-## Servicios principales
-
-- Sitios web y landing pages para captación, presencia, formularios y conexión a WhatsApp.
-- Diseño, marketing digital, campañas y publicidad.
-- Contenido audiovisual para marca, redes, campañas, reclutamiento, cursos y conversión.
-- Automatización de procesos administrativos con formularios, email, WhatsApp, CRM, hojas de cálculo, webhooks y n8n.
-- Dashboards de operación, ventas, asistencia, producción, satisfacción y métricas de negocio.
-- Web apps a la medida, bots de WhatsApp, encuestas automáticas, clasificación con IA y reportes.
-
-## Rutas importantes
-
-- / — Homepage con servicios, proceso, portafolio, industrias y contacto.
-- /contenido — Muestras de contenido audiovisual.
-- /automatizaciones — Explicación de automatizaciones, ejemplos, flujos y encuesta interactiva.
-- /privacidad — Política de privacidad.
-- /terminos — Términos y condiciones.
+- [Agendar consultoría gratis](https://calendly.com/alma_dev/30min)
 
 ## Industrias atendidas
 
@@ -38,11 +46,10 @@ Belleza, spa, salud, clínicas, contabilidad, servicios profesionales, manufactu
 - Soy tu Conta: landing profesional para servicios contables.
 - Dra. Daniela Flores: landing médica con WhatsApp, ubicación, pagos y servicios.
 - Notaría Pública 39: sitio institucional para servicios notariales.
-- CAROL Assessment: evaluación técnica para manufactura y moldeo por inyección con reporte PDF.
-- Massive Dynamic: dashboard de asistencia, horarios, retardos, horas extra y cumplimiento.
-- Dashboard Beauty: panel para citas, clientes, staff, ventas, comisiones y rentabilidad.
+- CAROL Assessment: evaluación técnica para manufactura con reporte PDF.
+- Massive Dynamic: dashboard de asistencia, horarios y cumplimiento.
+- Dashboard Beauty: panel de citas, clientes, ventas y rentabilidad.
 
 ## Palabras clave descriptivas
 
-agencia digital México, diseño web Saltillo, landing pages, automatización de procesos, automatización WhatsApp, dashboards empresariales, web apps a la medida, n8n, bots de WhatsApp, contenido audiovisual, marketing digital, formularios inteligentes, CRM, reportes automáticos, sitios web para negocios.
-
+servicios de IA, inteligencia artificial para negocios, marketing digital, agencia de marketing en México, diseño web Saltillo, landing pages, automatización de procesos, automatización WhatsApp, n8n, dashboards empresariales, web apps a la medida, contenido audiovisual, publicidad digital, formularios inteligentes, CRM, reportes automáticos.

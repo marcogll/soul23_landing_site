@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "mx.soul23/soul23",
+  "version": "1.0.0",
+  "title": "soul:23 — Servicios de IA, marketing y automatización",
+  "description": "Agencia digital mexicana de IA, marketing, sitios web y automatización.",
+  "websiteUrl": "https://soul23.mx/",
+  "endpoint": "https://soul23.mx/",
+  "capabilities": {
+    "tools": ["get_services", "get_company_info", "navigate_to", "request_quote", "submit_contact_form"],
+    "resources": ["https://soul23.mx/llms.txt", "https://soul23.mx/index.md"]
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://soul23.mx/",
+      "supportedProtocolVersions": ["2026-07-28"]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol/server-card": {
+      "transport": "webmcp",
+      "services": ["servicios de IA", "marketing digital", "diseño web", "automatización", "contenido audiovisual"],
+      "location": "Saltillo, Coahuila, México"
+    }
+  }
+}

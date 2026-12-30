@@ -6,6 +6,10 @@ import { defineConfig } from "vite";
 export default defineConfig({
   base: "./",
   plugins: [react()],
+  build: {
+    outDir: "hostinger_deploy",
+    emptyOutDir: true,
+  },
   server: {
     port: 1111,
   },

@@ -342,6 +342,9 @@ function MT() {
                 "code-path": "src/sections/ContactSection.tsx:212:13",
                 ref: n,
                 onSubmit: j,
+                toolname: "submit_contact_form",
+                tooldescription:
+                  "Envía una solicitud de cotización de servicios de IA, marketing digital, diseño web o automatización a soul:23.",
                 className:
                   "bg-white rounded-lg p-5 sm:p-7 md:p-10 shadow-card text-left opacity-100 md:opacity-0",
                 children: [

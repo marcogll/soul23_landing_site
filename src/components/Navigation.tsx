@@ -2,6 +2,8 @@
 import { C, g } from "../vendor/aliases";
 
 const S_ = [
+    { label: "Nosotros / About", href: "/about" },
+    { label: "Contacto / Contact", href: "/contact" },
     { label: "Sitios web", href: "#servicios" },
     { label: "Contenido", href: "#contenido" },
     { label: "Automatizaciones", href: "/automatizaciones" },

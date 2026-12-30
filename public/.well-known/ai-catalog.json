@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Agent-Card/ai-catalog/main/schema.json",
+  "name": "soul:23",
+  "description": "Agencia digital de servicios de IA, marketing, sitios web y automatización en México.",
+  "url": "https://soul23.mx/",
+  "documentation": "https://soul23.mx/llms.txt",
+  "mcpServers": [
+    {
+      "name": "mx.soul23/soul23",
+      "url": "https://soul23.mx/.well-known/mcp/server-card.json"
+    }
+  ]
+}

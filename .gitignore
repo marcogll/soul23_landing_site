@@ -1,6 +1,7 @@
 node_modules
 dist
 hostinger
+hostinger_deploy
 .DS_Store
 *.local
 public_html.zip

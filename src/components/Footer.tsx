@@ -180,11 +180,29 @@ function _c() {
               className: "flex items-center gap-6",
               children: [
                 g.jsx("a", {
+                  href: "/about",
+                  className:
+                    "text-caption text-ash hover:text-alabaster transition-colors",
+                  children: "About / Nosotros",
+                }),
+                g.jsx("a", {
+                  href: "/contact",
+                  className:
+                    "text-caption text-ash hover:text-alabaster transition-colors",
+                  children: "Contact / Contacto",
+                }),
+                g.jsx("a", {
                   "code-path": "src/components/Footer.tsx:95:13",
                   href: "/privacidad",
                   className:
                     "text-caption text-ash hover:text-alabaster transition-colors",
                   children: "Privacidad",
+                }),
+                g.jsx("a", {
+                  href: "/privacy",
+                  className:
+                    "text-caption text-ash hover:text-alabaster transition-colors",
+                  children: "Privacy (EN)",
                 }),
                 g.jsx("a", {
                   "code-path": "src/components/Footer.tsx:101:13",

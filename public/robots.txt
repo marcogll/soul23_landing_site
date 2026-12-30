@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://soul23.mx/sitemap.xml
+# Content Signals (https://www.content-signals.org/)
+Content-Signal: search=yes, ai-train=no
 
+Sitemap: https://soul23.mx/sitemap.xml

@@ -2,22 +2,55 @@
   RewriteEngine On
   RewriteBase /
 
-  # Serve the static English privacy policy directly (no redirect)
+  # MCP / AI discovery documents (JSON, not HTML)
+  RewriteRule ^\.well-known/mcp/server-card\.json$ .well-known/mcp/server-card.json [L]
+  RewriteRule ^\.well-known/ai-catalog\.json$ .well-known/ai-catalog.json [L]
+
+  # Content negotiation: serve Markdown when an agent requests it
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteCond %{REQUEST_URI} ^/?$ [NC]
+  RewriteRule ^$ index.md [L]
+
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteRule ^(about|contact|contenido|automatizaciones|privacidad|privacy|terminos)/?$ $1/index.md [L]
+
+  # Static English privacy policy (no redirect)
   RewriteRule ^privacy$ privacy/index.html [L]
 
+  # Existing files and directories are served directly
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]
 
-  RewriteRule ^ index.html [L]
+  # Missing pages must return a real 404 (agents rely on HTTP status)
+  RewriteRule ^ index.html [R=404,L]
 </IfModule>
 
 <IfModule mod_mime.c>
   AddType image/svg+xml svg svgz
   AddType video/mp4 mp4
+  AddType text/markdown .md
+  AddType application/json .json
 </IfModule>
 
 <IfModule mod_headers.c>
+  # RFC 8288 Link header advertising machine-readable alternates
+  <Files "index.html">
+    Header set Link "<https://soul23.mx/llms.txt>; rel=\"alternate\"; type=\"text/plain\", <https://soul23.mx/index.md>; rel=\"alternate\"; type=\"text/markdown\""
+  </Files>
+
+  <FilesMatch "\.md$">
+    Header set Content-Type "text/markdown; charset=utf-8"
+  </FilesMatch>
+
+  <FilesMatch "server-card\.json$">
+    Header set Content-Type "application/json; charset=utf-8"
+    Header set Access-Control-Allow-Origin "*"
+  </FilesMatch>
+
+  Header set Content-Signal "search=yes, ai-train=no"
+  Header set Permissions-Policy "tools=(self)"
+
   <FilesMatch "\.(js|css|png|jpg|jpeg|gif|svg|webp|mp4|woff|woff2)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
@@ -26,3 +59,5 @@
     Header set Cache-Control "public, max-age=0, must-revalidate"
   </FilesMatch>
 </IfModule>
+
+ErrorDocument 404 /404.html

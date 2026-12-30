@@ -63,11 +63,21 @@ npm run dev       # http://localhost:1111
 npm run build
 ```
 
-El resultado queda en `dist/` listo para copiarse a `public_html/` del hosting (incluye `.htaccess` y `_redirects` tomados de `public/`).
+El resultado queda en `hostinger_deploy/` listo para copiarse a `public_html/` del hosting (incluye `.htaccess`, `_redirects`, llms.txt, Markdown, MCP Server Card y HTML estático de cada ruta). También se genera `hostinger-deploy.zip` con el mismo contenido.
 
 ```bash
 npm run preview   # vista previa local del build
 ```
+
+## Agent-readiness (WebMCP / MCP / llms.txt)
+
+El sitio expone metadatos y herramientas para agentes en el navegador:
+
+- **WebMCP:** `src/lib/webmcp.ts` registra `get_services`, `get_company_info`, `navigate_to` y `request_quote` al cargar la página (`document.modelContext` / `navigator.modelContext`); el formulario de contacto además lleva anotaciones declarativas `toolname` / `tooldescription`.
+- **MCP Server Card:** `public/.well-known/mcp/server-card.json` (y `ai-catalog.json`).
+- **Descubrimiento:** `public/llms.txt`, `public/index.md` (y versiones Markdown por ruta), `Content-Signal: search=yes, ai-train=no`, cabecera `Link` RFC 8288 y negociación `Accept: text/markdown` en `.htaccess`.
+- **Rutas estáticas:** todas las páginas del sitio tienen HTML prerenderizado en `public/<ruta>/index.html`; las URLs inexistentes devuelven `404` real (`ErrorDocument 404 /404.html`).
+- **Datos estructurados:** `Organization` / `LocalBusiness` con dirección, contacto y catálogo de servicios de IA y marketing en `index.html`.
 
 ## Verificación de propiedad en Google Search Console
 
