@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /sin-precios/
-
-Sitemap: https://restro.soul23.cloud/sitemap.xml

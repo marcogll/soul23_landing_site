@@ -47,7 +47,7 @@ El renderizado del proyecto coincide con el del build original.
 | `public/privacy/index.html` | Política de privacidad en inglés en HTML estático (servida en `/privacy` sin JS, para verificación de Google) |
 | `src/index.css` | Estilos compilados y personalizados del sitio |
 | `src/vendor/` | Implementaciones empaquetadas de librerías de terceros y aliases (`react`, `gsap`, `lenis`, `react-router-dom`) |
-| `public/` | Imágenes, videos, fuentes, `.htaccess`, `_redirects`, SEO y micrositios (`dradfg`, `pinturas_mg`, `pitch-restro`, `soytuconta`) |
+| `public/` | Imágenes, videos, fuentes, `.htaccess`, `_redirects`, SEO y la política estática `/privacy` |
 | `public_html.zip` | Respaldo del sitio estático original |
 
 ## Desarrollo
