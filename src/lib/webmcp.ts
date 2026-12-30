@@ -70,7 +70,9 @@ const TOOLS: WebMCPTool[] = [
         content: "https://soul23.mx/contenido",
         automations: "https://soul23.mx/automatizaciones",
         privacy: "https://soul23.mx/privacidad",
+        privacyEn: "https://soul23.mx/privacy",
         terms: "https://soul23.mx/terminos",
+        termsEn: "https://soul23.mx/terms",
         llms: "https://soul23.mx/llms.txt",
       },
     }),
@@ -92,6 +94,7 @@ const TOOLS: WebMCPTool[] = [
             "privacidad",
             "privacy",
             "terminos",
+            "terms",
           ],
           description: "Destination page slug.",
         },
@@ -109,6 +112,7 @@ const TOOLS: WebMCPTool[] = [
         privacidad: "/privacidad",
         privacy: "/privacy",
         terminos: "/terminos",
+        terms: "/terms",
       };
       const path = paths[String(page)];
       if (!path) return `Unknown page: ${page}`;

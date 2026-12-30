@@ -12,7 +12,7 @@
   RewriteRule ^$ index.md [L]
 
   RewriteCond %{HTTP:Accept} text/markdown [NC]
-  RewriteRule ^(about|contact|contenido|automatizaciones|privacidad|privacy|terminos)/?$ $1/index.md [L]
+  RewriteRule ^(about|contact|contenido|automatizaciones|privacidad|privacy|terminos|terms)/?$ $1/index.md [L]
 
   # Static English privacy policy (no redirect)
   RewriteRule ^privacy$ privacy/index.html [L]

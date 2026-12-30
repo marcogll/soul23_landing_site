@@ -7,6 +7,7 @@ import { PrivacyEnPage } from "./pages/PrivacyEnPage";
 import { AboutPage } from "./pages/AboutPage";
 import { ContactPage } from "./pages/ContactPage";
 import { E4 as TermsPage } from "./pages/TermsPage";
+import { TermsEnPage } from "./pages/TermsEnPage";
 
 export default function App() {
   return (
@@ -19,6 +20,7 @@ export default function App() {
       <Route path="/privacidad" element={<PrivacyPage />} />
       <Route path="/privacy" element={<PrivacyEnPage />} />
       <Route path="/terminos" element={<TermsPage />} />
+      <Route path="/terms" element={<TermsEnPage />} />
     </Routes>
   );
 }

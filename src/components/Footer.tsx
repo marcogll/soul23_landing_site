@@ -211,6 +211,12 @@ function _c() {
                     "text-caption text-ash hover:text-alabaster transition-colors",
                   children: "Términos",
                 }),
+                g.jsx("a", {
+                  href: "/terms",
+                  className:
+                    "text-caption text-ash hover:text-alabaster transition-colors",
+                  children: "Terms (EN)",
+                }),
               ],
             }),
           ],

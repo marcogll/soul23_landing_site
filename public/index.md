@@ -31,6 +31,7 @@ Belleza, spa, salud, clínicas, contabilidad, servicios profesionales, manufactu
 - [Política de privacidad](/privacidad)
 - [Privacy Policy (EN)](/privacy)
 - [Términos](/terminos)
+- [Terms of Service (EN)](/terms)
 - [llms.txt](/llms.txt)
 
 ## Contacto

@@ -16,6 +16,7 @@ MCP Server Card: https://soul23.mx/.well-known/mcp/server-card.json
 - [Política de privacidad (español)](https://soul23.mx/privacidad)
 - [Privacy Policy (English)](https://soul23.mx/privacy)
 - [Términos y condiciones](https://soul23.mx/terminos)
+- [Terms of Service (English)](https://soul23.mx/terms)
 
 ## Servicios de IA y marketing
 
